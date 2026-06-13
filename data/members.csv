@@ -1,0 +1,5 @@
+ID,NAME,EMAIL,PHONE,BORROWED_ITEM_IDS
+M102,Alice Johnson,alice@example.com,9876543210,NULL
+M103,Bob Smith,bob@example.com,9123456789,NULL
+M104,Carol Williams,carol@example.com,9988776655,NULL
+M101,sameer,sameer@gmail.com,7760161621,NULL

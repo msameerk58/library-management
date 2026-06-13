@@ -1,0 +1,8 @@
+TYPE,ID,TITLE,AUTHOR,ISBN,GENRE,YEAR,AVAILABLE,BORROWED_BY
+BOOK,B107,The Alchemist,Paulo Coelho,9780062315007,Fiction,1988,true,NULL
+BOOK,B105,Effective Java,Joshua Bloch,9780134685991,Programming,2018,true,NULL
+BOOK,B106,Head First Java,Kathy Sierra,9780596009205,Education,2005,true,NULL
+BOOK,B103,The Pragmatic Programmer,Andrew Hunt,9780201616224,Programming,1999,true,NULL
+BOOK,B104,Design Patterns,Gang of Four,9780201633610,Programming,1994,true,NULL
+BOOK,B101,dragon,me,124,action,2005,true,NULL
+BOOK,B102,Clean Code,Robert C. Martin,9780132350884,Programming,2008,true,NULL
